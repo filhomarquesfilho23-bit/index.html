@@ -1,1 +1,1083 @@
 
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="NEXUS SITE · Criação de sites profissionais, catálogos digitais e landing pages com agendamento e pedidos integrados ao WhatsApp." />
+  <title>NEXUS SITE · Criação de Sites Profissionais & Alta Conversão</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #050811;
+      --surface: #0b1120;
+      --surface-alt: #0f172a;
+      --text: #f8fafc;
+      --text-muted: #94a3b8;
+      --cyan: #06b6d4;
+      --neon-blue: #3b82f6;
+      --cyan-glow: rgba(6, 182, 212, 0.25);
+      --whatsapp: #16a34a;
+      --whatsapp-hover: #15803d;
+      --border: rgba(56, 189, 248, 0.2);
+      --radius: 16px;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+      background-image:
+        radial-gradient(circle at 15% 10%, rgba(6, 182, 212, 0.13), transparent 36%),
+        radial-gradient(circle at 85% 25%, rgba(59, 130, 246, 0.13), transparent 42%);
+    }
+
+    h1, h2, h3, .display {
+      font-family: 'Space Grotesk', sans-serif;
+      line-height: 1.15;
+    }
+
+    a { text-decoration: none; color: inherit; }
+
+    .container {
+      width: 100%;
+      max-width: 1140px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+
+    /* HEADER */
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: rgba(5, 8, 17, 0.9);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .nav-wrap {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 72px;
+      gap: 16px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .brand-icon {
+      width: 38px;
+      height: 38px;
+      border-radius: 10px;
+      background: linear-gradient(135deg, var(--cyan), var(--neon-blue));
+      display: grid;
+      place-items: center;
+      font-weight: 800;
+      color: #040711;
+      font-family: 'Space Grotesk', sans-serif;
+      box-shadow: 0 0 18px var(--cyan-glow);
+      flex-shrink: 0;
+    }
+
+    .brand-title {
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: 1.32rem;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      color: #fff;
+    }
+
+    .brand-sub {
+      display: block;
+      font-size: 0.68rem;
+      text-transform: uppercase;
+      letter-spacing: 0.14em;
+      color: var(--cyan);
+      font-weight: 600;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 24px;
+      font-size: 0.9rem;
+      font-weight: 500;
+      color: var(--text-muted);
+    }
+    .nav-links a:hover { color: var(--cyan); }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 12px 22px;
+      border-radius: 999px;
+      font-weight: 700;
+      font-size: 0.9rem;
+      cursor: pointer;
+      border: none;
+      transition: all 0.2s ease;
+    }
+
+    .btn-cyan {
+      background: linear-gradient(135deg, var(--cyan), var(--neon-blue));
+      color: #030712;
+      box-shadow: 0 0 22px var(--cyan-glow);
+    }
+    .btn-cyan:hover { transform: translateY(-2px); filter: brightness(1.08); }
+
+    .btn-outline {
+      background: rgba(15, 23, 42, 0.75);
+      border: 1px solid var(--border);
+      color: var(--text);
+    }
+    .btn-outline:hover { border-color: var(--cyan); color: var(--cyan); }
+
+    .btn-whatsapp {
+      background: var(--whatsapp);
+      color: #fff;
+    }
+    .btn-whatsapp:hover { background: var(--whatsapp-hover); transform: translateY(-1px); }
+
+    /* HERO */
+    .hero { padding: 60px 0 52px; }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr;
+      gap: 40px;
+      align-items: center;
+    }
+
+    .badge-top {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 6px 14px;
+      background: rgba(6, 182, 212, 0.1);
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      font-size: 0.78rem;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--cyan);
+      margin-bottom: 18px;
+    }
+
+    .pulse-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: var(--cyan);
+      box-shadow: 0 0 8px var(--cyan);
+      animation: pulse 1.8s infinite;
+    }
+
+    @keyframes pulse {
+      0%, 100% { opacity: 1; transform: scale(1); }
+      50% { opacity: 0.4; transform: scale(1.3); }
+    }
+
+    .hero h1 {
+      font-size: clamp(2.15rem, 4.8vw, 3.45rem);
+      font-weight: 700;
+      margin-bottom: 18px;
+    }
+
+    .gradient-text {
+      background: linear-gradient(90deg, #38bdf8, #3b82f6, #22d3ee);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    .hero p {
+      font-size: 1.04rem;
+      color: var(--text-muted);
+      margin-bottom: 28px;
+      max-width: 550px;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 32px;
+    }
+
+    .stats-bar {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 16px;
+      padding-top: 24px;
+      border-top: 1px solid var(--border);
+    }
+
+    .stat-item strong {
+      display: block;
+      font-size: 1.35rem;
+      font-weight: 800;
+      color: var(--cyan);
+    }
+
+    .stat-item span {
+      font-size: 0.82rem;
+      color: var(--text-muted);
+    }
+
+    .hero-panel {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 22px;
+      padding: 24px;
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.55);
+    }
+
+    .panel-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding-bottom: 14px;
+      margin-bottom: 18px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .dots { display: flex; gap: 6px; }
+    .dots span { width: 10px; height: 10px; border-radius: 50%; background: #334155; }
+    .dots span:first-child { background: #ef4444; }
+    .dots span:nth-child(2) { background: #eab308; }
+    .dots span:nth-child(3) { background: #22c55e; }
+
+    .feature-checklist { display: grid; gap: 12px; }
+    .feature-row {
+      background: var(--surface-alt);
+      border: 1px solid rgba(56, 189, 248, 0.14);
+      padding: 12px 14px;
+      border-radius: 12px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      font-size: 0.9rem;
+    }
+
+    .tag-ok {
+      font-size: 0.72rem;
+      font-weight: 700;
+      color: var(--cyan);
+      background: rgba(6, 182, 212, 0.12);
+      padding: 4px 10px;
+      border-radius: 999px;
+      white-space: nowrap;
+    }
+
+    /* SECTIONS */
+    section { padding: 64px 0; }
+    .section-alt {
+      background: var(--surface);
+      border-top: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .section-head {
+      margin-bottom: 36px;
+      max-width: 650px;
+    }
+
+    .section-eyebrow {
+      font-size: 0.78rem;
+      text-transform: uppercase;
+      letter-spacing: 0.14em;
+      color: var(--cyan);
+      font-weight: 700;
+      margin-bottom: 8px;
+    }
+
+    .section-head h2 {
+      font-size: clamp(1.9rem, 3.8vw, 2.6rem);
+      margin-bottom: 10px;
+    }
+
+    .section-head p { color: var(--text-muted); font-size: 0.98rem; }
+
+    /* TABS & PACKAGES */
+    .tabs {
+      display: flex;
+      gap: 10px;
+      overflow-x: auto;
+      padding-bottom: 12px;
+      margin-bottom: 24px;
+      scrollbar-width: none;
+    }
+    .tabs::-webkit-scrollbar { display: none; }
+
+    .tab-btn {
+      padding: 10px 18px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: var(--surface-alt);
+      color: var(--text-muted);
+      font-weight: 600;
+      font-size: 0.88rem;
+      white-space: nowrap;
+      cursor: pointer;
+      transition: all 0.2s;
+    }
+
+    .tab-btn.active {
+      background: linear-gradient(135deg, var(--cyan), var(--neon-blue));
+      color: #030712;
+      border-color: transparent;
+      font-weight: 700;
+    }
+
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(310px, 1fr));
+      gap: 16px;
+    }
+
+    .service-card {
+      background: var(--surface-alt);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 22px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 14px;
+      transition: transform 0.2s, border-color 0.2s;
+    }
+
+    .service-card:hover {
+      transform: translateY(-2px);
+      border-color: var(--cyan);
+    }
+
+    .service-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 12px;
+    }
+
+    .service-name { font-weight: 700; font-size: 1.05rem; color: #fff; }
+    .service-price { font-weight: 800; color: var(--cyan); white-space: nowrap; font-size: 1rem; }
+    .service-desc { font-size: 0.88rem; color: var(--text-muted); }
+
+    .service-footer {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding-top: 12px;
+      border-top: 1px solid rgba(255, 255, 255, 0.08);
+      font-size: 0.82rem;
+      color: var(--text-muted);
+    }
+
+    .mini-book {
+      color: #030712;
+      font-weight: 700;
+      cursor: pointer;
+      background: var(--cyan);
+      padding: 6px 14px;
+      border-radius: 999px;
+      border: none;
+    }
+    .mini-book:hover { filter: brightness(1.1); }
+
+    /* MODELS SHOWCASE */
+    .models-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 18px;
+    }
+
+    .model-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 22px;
+    }
+
+    .model-badge {
+      display: inline-block;
+      font-size: 0.74rem;
+      font-weight: 700;
+      color: var(--cyan);
+      background: rgba(6, 182, 212, 0.12);
+      padding: 4px 10px;
+      border-radius: 999px;
+      margin-bottom: 12px;
+    }
+
+    .model-card h3 { font-size: 1.25rem; margin-bottom: 8px; }
+    .model-card p { font-size: 0.88rem; color: var(--text-muted); }
+
+    /* PROCESS STEPS */
+    .steps-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 18px;
+      margin-top: 24px;
+    }
+
+    .step-card {
+      background: var(--surface-alt);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 20px;
+    }
+
+    .step-num {
+      font-family: 'Space Grotesk', sans-serif;
+      font-weight: 700;
+      font-size: 1.4rem;
+      color: var(--cyan);
+      margin-bottom: 6px;
+    }
+
+    /* ORDER CONFIGURATOR */
+    .booking-box {
+      background: var(--surface-alt);
+      border: 1px solid var(--border);
+      border-radius: 24px;
+      padding: 32px;
+    }
+
+    .booking-steps {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 24px;
+    }
+
+    .form-group { margin-bottom: 20px; }
+    .form-label {
+      display: block;
+      font-weight: 700;
+      font-size: 0.92rem;
+      margin-bottom: 10px;
+      color: #fff;
+    }
+
+    .chips-wrap { display: flex; flex-wrap: wrap; gap: 8px; }
+
+    .chip-check {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 8px 14px;
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      font-size: 0.84rem;
+      cursor: pointer;
+      background: var(--surface);
+      color: var(--text-muted);
+      user-select: none;
+      transition: all 0.15s;
+    }
+
+    .chip-check input { display: none; }
+    .chip-check.selected {
+      background: linear-gradient(135deg, var(--cyan), var(--neon-blue));
+      color: #030712;
+      border-color: transparent;
+      font-weight: 700;
+    }
+
+    .input-field {
+      width: 100%;
+      padding: 12px 14px;
+      border-radius: 12px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      font-family: inherit;
+      font-size: 0.92rem;
+      color: #fff;
+    }
+    .input-field:focus {
+      outline: none;
+      border-color: var(--cyan);
+    }
+    .input-field::placeholder { color: #64748b; }
+
+    .summary-box {
+      background: var(--surface);
+      border-radius: 16px;
+      padding: 20px;
+      margin-top: 12px;
+      border: 1px solid var(--border);
+    }
+
+    .copy-fallback {
+      margin-top: 10px;
+      width: 100%;
+      font-size: 0.84rem;
+    }
+
+    /* FAQ */
+    .faq-list { display: grid; gap: 12px; }
+    details {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 16px 20px;
+    }
+    summary {
+      font-weight: 700;
+      cursor: pointer;
+      list-style: none;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    details p { margin-top: 10px; font-size: 0.92rem; color: var(--text-muted); }
+
+    /* FOOTER */
+    footer {
+      background: #03050c;
+      border-top: 1px solid var(--border);
+      padding: 48px 0 88px;
+    }
+
+    .footer-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 28px;
+      padding-bottom: 28px;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+    }
+
+    .footer-title { font-weight: 700; margin-bottom: 10px; color: #fff; font-size: 0.95rem; }
+    .footer-text { font-size: 0.88rem; color: var(--text-muted); line-height: 1.7; }
+
+    .floating-wa {
+      position: fixed;
+      bottom: 20px;
+      right: 20px;
+      z-index: 99;
+      box-shadow: 0 10px 25px rgba(22, 163, 74, 0.4);
+    }
+
+    /* MODAL DE CONFIGURAÇÃO RÁPIDA */
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(2, 6, 23, 0.82);
+      backdrop-filter: blur(6px);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+      z-index: 200;
+    }
+    .modal-backdrop.open { display: flex; }
+    .modal-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 24px;
+      width: 100%;
+      max-width: 420px;
+    }
+
+    @media (max-width: 860px) {
+      .hero-grid, .booking-steps { grid-template-columns: 1fr; }
+      .nav-links { display: none; }
+      .hero { padding-top: 32px; }
+      .booking-box { padding: 20px; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- CABEÇALHO -->
+  <header>
+    <div class="container nav-wrap">
+      <a href="#" class="brand">
+        <div class="brand-icon">NX</div>
+        <div>
+          <span class="brand-title">NEXUS SITE</span>
+          <span class="brand-sub">Estúdio Web & Automação</span>
+        </div>
+      </a>
+
+      <nav class="nav-links">
+        <a href="#planos">Planos & Serviços</a>
+        <a href="#modelos">Modelos</a>
+        <a href="#como-funciona">Como Funciona</a>
+        <a href="#orcamento">Montar Site</a>
+        <a href="#duvidas">Dúvidas</a>
+      </nav>
+
+      <a href="#orcamento" class="btn btn-cyan">Criar meu site</a>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="container hero-grid">
+      <div>
+        <div class="badge-top">
+          <span class="pulse-dot"></span>
+          <span>Sites profissionais prontos para vender</span>
+        </div>
+        <h1>Seu negócio com um <span class="gradient-text">site profissional</span> que converte clientes no WhatsApp.</h1>
+        <p>
+          Desenvolvemos páginas rápidas, responsivas para celular, com catálogo organizado, agendador automático e publicação online sem mensalidade pesada.
+        </p>
+        <div class="hero-actions">
+          <a href="#orcamento" class="btn btn-cyan">Solicitar orçamento agora</a>
+          <a href="#planos" class="btn btn-outline">Ver planos e valores</a>
+        </div>
+
+        <div class="stats-bar">
+          <div class="stat-item">
+            <strong>100%</strong>
+            <span>Adaptado para celular</span>
+          </div>
+          <div class="stat-item">
+            <strong>48h</strong>
+            <span>Entrega ágil da base</span>
+          </div>
+          <div class="stat-item">
+            <strong>WhatsApp</strong>
+            <span>Pedido direto integrado</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-panel">
+        <div class="panel-header">
+          <div class="dots"><span></span><span></span><span></span></div>
+          <span style="font-size: 0.78rem; color: var(--cyan); font-weight: 700;">NEXUS ENGINE · ATIVO</span>
+        </div>
+        <div class="feature-checklist">
+          <div class="feature-row">
+            <span>Catálogo interativo por categorias</span>
+            <span class="tag-ok">INCLUSO</span>
+          </div>
+          <div class="feature-row">
+            <span>Agendador / Pedido direto no WhatsApp</span>
+            <span class="tag-ok">INCLUSO</span>
+          </div>
+          <div class="feature-row">
+            <span>Design moderno (Claro ou Dark Neon)</span>
+            <span class="tag-ok">INCLUSO</span>
+          </div>
+          <div class="feature-row">
+            <span>Link público otimizado para Instagram/TikTok</span>
+            <span class="tag-ok">INCLUSO</span>
+          </div>
+          <div class="feature-row">
+            <span>Botão de localização Google Maps / Waze</span>
+            <span class="tag-ok">INCLUSO</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PLANOS E SERVIÇOS -->
+  <section id="planos" class="section-alt">
+    <div class="container">
+      <div class="section-head">
+        <div class="section-eyebrow">Soluções NEXUS SITE</div>
+        <h2>Escolha o formato ideal para o seu projeto</h2>
+        <p>Filtre por categoria e selecione o modelo que melhor se adapta ao seu negócio.</p>
+      </div>
+
+      <div class="tabs" id="categoryTabs">
+        <button class="tab-btn active" data-cat="sites">Sites Completos (3)</button>
+        <button class="tab-btn" data-cat="lojas">Catálogos & Lojas (3)</button>
+        <button class="tab-btn" data-cat="extras">Recursos & Melhorias (3)</button>
+      </div>
+
+      <div class="services-grid" id="servicesGrid"></div>
+    </div>
+  </section>
+
+  <!-- MODELOS POR SEGMENTO -->
+  <section id="modelos">
+    <div class="container">
+      <div class="section-head">
+        <div class="section-eyebrow">Segmentos atendidos</div>
+        <h2>Estruturas prontas para qualquer ramo</h2>
+        <p>Cada site é personalizado com a identidade visual, fotos, preços e contato da sua empresa.</p>
+      </div>
+
+      <div class="models-grid">
+        <div class="model-card">
+          <span class="model-badge">MODELO 01</span>
+          <h3>Salões, Barbearias & Estética</h3>
+          <p>Abas de serviços com preços, duração, portfólio de trabalhos, equipe e agendamento automático no WhatsApp.</p>
+        </div>
+        <div class="model-card">
+          <span class="model-badge">MODELO 02</span>
+          <h3>Lojas, Vitrine & Delivery</h3>
+          <p>Catálogo organizado por categorias, fotos dos produtos, botão de compra/Pix e envio do pedido pronto no WhatsApp.</p>
+        </div>
+        <div class="model-card">
+          <span class="model-badge">MODELO 03</span>
+          <h3>Clínicas, Profissionais & Serviços</h3>
+          <p>Apresentação de autoridade, especialidades, avaliações de clientes, perguntas frequentes e localização no mapa.</p>
+        </div>
+        <div class="model-card">
+          <span class="model-badge">MODELO 04</span>
+          <h3>Página Bio & Lançamentos</h3>
+          <p>Página rápida de alta conversão para tráfego do TikTok e Instagram com links diretos e captura de clientes.</p>
+        </div>
+      </div>
+
+      <div id="como-funciona" style="margin-top: 56px;">
+        <div class="section-head" style="margin-bottom: 16px;">
+          <div class="section-eyebrow">Passo a passo</div>
+          <h2>Do pedido ao link no ar</h2>
+        </div>
+        <div class="steps-grid">
+          <div class="step-card">
+            <div class="step-num">01. Escolha</div>
+            <p class="service-desc">Selecione o modelo de site e envie o nome do negócio e os serviços ou produtos.</p>
+          </div>
+          <div class="step-card">
+            <div class="step-num">02. Criação</div>
+            <p class="service-desc">Montamos a estrutura completa, cores, botões de WhatsApp e adaptação para celular.</p>
+          </div>
+          <div class="step-card">
+            <div class="step-num">03. Publicação</div>
+            <p class="service-desc">Publicamos o site online com link seguro pronto para colocar na bio e divulgar.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONFIGURADOR DE ORÇAMENTO VIA WHATSAPP -->
+  <section id="orcamento" class="section-alt">
+    <div class="container">
+      <div class="section-head">
+        <div class="section-eyebrow">Orçamento instantâneo</div>
+        <h2>Monte o pedido do seu site</h2>
+        <p>Selecione o tipo de site, o estilo visual e informe os dados do seu negócio para gerar a solicitação pronta.</p>
+      </div>
+
+      <div class="booking-box">
+        <div class="booking-steps">
+          <div>
+            <div class="form-group">
+              <label class="form-label">1. O que você precisa criar? (pode marcar mais de um)</label>
+              <div class="chips-wrap" id="bookingServicesChips"></div>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label">2. Estilo visual preferido</label>
+              <div class="chips-wrap" id="bookingStyleChips">
+                <label class="chip-check selected"><input type="radio" name="style" value="Dark Moderno (Ciano/Neon)" checked>Dark Moderno (Ciano/Neon)</label>
+                <label class="chip-check"><input type="radio" name="style" value="Claro & Elegante">Claro & Elegante</label>
+                <label class="chip-check"><input type="radio" name="style" value="Cores da minha marca">Cores da minha marca</label>
+              </div>
+            </div>
+          </div>
+
+          <div>
+            <div class="form-group">
+              <label class="form-label" for="businessName">3. Nome da sua empresa ou projeto</label>
+              <input type="text" id="businessName" class="input-field" placeholder="Ex.: Studio Bela Forma, Loja Prime..." />
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="businessSegment">4. Ramo de atividade</label>
+              <input type="text" id="businessSegment" class="input-field" placeholder="Ex.: Salão de beleza, loja de roupas, assistência..." />
+            </div>
+
+            <div class="summary-box">
+              <div style="font-size: 0.85rem; color: var(--text-muted); margin-bottom: 4px;">Resumo da solicitação:</div>
+              <div id="bookingSummary" style="font-weight: 600; font-size: 0.92rem; margin-bottom: 14px; color: #fff;">Selecione pelo menos uma opção acima.</div>
+              <button type="button" id="sendWhatsappBtn" class="btn btn-whatsapp" style="width: 100%;">
+                Enviar pedido pelo WhatsApp →
+              </button>
+              <button type="button" id="copyRequestBtn" class="btn btn-outline copy-fallback">
+                Copiar resumo do pedido
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="duvidas">
+    <div class="container">
+      <div class="section-head">
+        <div class="section-eyebrow">Perguntas frequentes</div>
+        <h2>Como funciona a criação</h2>
+      </div>
+
+      <div class="faq-list">
+        <details open>
+          <summary>O site funciona bem no celular? <span>+</span></summary>
+          <p>Sim. Todos os projetos da NEXUS SITE são desenvolvidos primeiro para celular (mobile-first), carregando rápido mesmo em conexão móvel.</p>
+        </details>
+        <details>
+          <summary>Preciso pagar mensalidade cara de plataforma? <span>+</span></summary>
+          <p>Não. Entregamos o código otimizado e publicamos em infraestrutura moderna e gratuita (Vercel / GitHub Pages), sem taxas ocultas.</p>
+        </details>
+        <details>
+          <summary>Como funciona o agendamento pelo WhatsApp? <span>+</span></summary>
+          <p>Seu cliente escolhe os serviços, horários ou produtos direto na página, e o sistema abre o WhatsApp com a mensagem já organizada.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- RODAPÉ -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="brand-title" style="margin-bottom: 8px;">NEXUS SITE</div>
+          <p class="footer-text">Criação de sites profissionais, landing pages de alta conversão e catálogos digitais sob medida.</p>
+        </div>
+
+        <div>
+          <div class="footer-title">Atendimento</div>
+          <p class="footer-text">
+            Atendimento 100% Online · Todo o Brasil<br>
+            Segunda a Sábado · 08h às 20h
+          </p>
+        </div>
+
+        <div>
+          <div class="footer-title">Canal Oficial</div>
+          <p class="footer-text">
+            Projeto: NEXUS SITE<br>
+            <span id="displayPhoneStatus">Atendimento via WhatsApp Integrado</span><br>
+            <button type="button" id="openConfigBtn" style="margin-top:8px; background:none; border:1px solid rgba(56,189,248,0.3); color:var(--cyan); padding:4px 10px; border-radius:8px; font-size:0.78rem; cursor:pointer;">
+              ⚙ Configurar WhatsApp de recebimento
+            </button>
+          </p>
+        </div>
+      </div>
+
+      <div style="padding-top: 24px; font-size: 0.8rem; color: #64748b; text-align: center;">
+        © 2026 NEXUS SITE · Todos os direitos reservados.
+      </div>
+    </div>
+  </footer>
+
+  <!-- BOTÃO FLUTUANTE -->
+  <a href="#orcamento" class="btn btn-whatsapp floating-wa">Criar meu site</a>
+
+  <!-- MODAL PARA CONFIGURAR WHATSAPP DIRETO NO NAVEGADOR -->
+  <div class="modal-backdrop" id="configModal">
+    <div class="modal-card">
+      <h3 style="margin-bottom: 8px;">Configurar WhatsApp</h3>
+      <p style="font-size: 0.86rem; color: var(--text-muted); margin-bottom: 14px;">
+        Digite o número com DDI (55) e DDD para onde os pedidos do site serão enviados (ex.: 5589999999999).
+      </p>
+      <input type="tel" id="waInputConfig" class="input-field" placeholder="55 + DDD + Número" style="margin-bottom: 14px;" />
+      <div style="display: flex; gap: 10px;">
+        <button type="button" id="saveConfigBtn" class="btn btn-cyan" style="flex:1;">Salvar número</button>
+        <button type="button" id="closeConfigBtn" class="btn btn-outline">Fechar</button>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    // NÚMERO PADRÃO (DEIXE VAZIO OU COLOQUE SEU DDI+DDD+NÚMERO ENTRE AS ASPAS)
+    const DEFAULT_WHATSAPP = "";
+
+    function getWhatsappNumber() {
+      const saved = localStorage.getItem("nexus_site_wa");
+      return (saved || DEFAULT_WHATSAPP).replace(/\D/g, "");
+    }
+
+    function updatePhoneLabel() {
+      const num = getWhatsappNumber();
+      const label = document.getElementById("displayPhoneStatus");
+      if (num.length >= 12) {
+        label.textContent = `WhatsApp ativo: +${num}`;
+      } else {
+        label.textContent = "Atendimento via WhatsApp Integrado";
+      }
+    }
+
+    const SERVICES = [
+      { id: "landing-pro", cat: "sites", name: "Landing Page Profissional", price: "R$ 290", duration: "Entrega 48h", desc: "Página única completa com serviços, portfólio, avaliações, FAQ e botão direto para WhatsApp." },
+      { id: "site-agendador", cat: "sites", name: "Site com Agendador WhatsApp", price: "R$ 390", duration: "Entrega 3 dias", desc: "Ideal para salões, barbearias e clínicas: cliente marca serviço, profissional e turno antes de chamar." },
+      { id: "bio-express", cat: "sites", name: "Página Bio & Conversão", price: "R$ 150", duration: "Entrega 24h", desc: "Página rápida para link da bio do TikTok e Instagram com apresentação profissional e links diretos." },
+
+      { id: "catalogo-vitrine", cat: "lojas", name: "Catálogo Digital de Produtos", price: "R$ 350", duration: "Entrega 3 dias", desc: "Vitrine organizada por categorias com fotos, preços e envio do pedido formatado no WhatsApp." },
+      { id: "loja-pix", cat: "lojas", name: "Vitrine + Link de Pagamento / Pix", price: "R$ 450", duration: "Entrega 4 dias", desc: "Estrutura comercial pronta para receber pedidos com checkout via Mercado Pago, Pix e WhatsApp." },
+      { id: "cardapio-digital", cat: "lojas", name: "Cardápio / Tabela Interativa", price: "R$ 250", duration: "Entrega 48h", desc: "Lista interativa com filtros rápidos e soma de itens para atendimento ágil no celular." },
+
+      { id: "publicacao-dominio", cat: "extras", name: "Publicação Online & Configuração", price: "R$ 90", duration: "Mesmo dia", desc: "Colocamos seu site no ar com link seguro (HTTPS) pronto para compartilhar nas redes sociais." },
+      { id: "redesign", cat: "extras", name: "Modernização de Site Antigo", price: "R$ 220", duration: "Entrega 48h", desc: "Transformamos páginas desatualizadas em um layout moderno, rápido e responsivo para celular." },
+      { id: "manutencao", cat: "extras", name: "Pacote de Atualizações", price: "R$ 80", duration: "Sob demanda", desc: "Atualização de tabela de preços, novos serviços, fotos e promoções no seu site." }
+    ];
+
+    const selectedServices = new Set();
+    const gridEl = document.getElementById("servicesGrid");
+    const chipsContainer = document.getElementById("bookingServicesChips");
+    const summaryEl = document.getElementById("bookingSummary");
+
+    function renderServices(category) {
+      const filtered = SERVICES.filter(s => s.cat === category);
+      gridEl.innerHTML = filtered.map(item => `
+        <div class="service-card">
+          <div>
+            <div class="service-top">
+              <div class="service-name">${item.name}</div>
+              <div class="service-price">${item.price}</div>
+            </div>
+            <p class="service-desc" style="margin-top:8px;">${item.desc}</p>
+          </div>
+          <div class="service-footer">
+            <span>⚡ ${item.duration}</span>
+            <button type="button" class="mini-book" onclick="quickSelect('${item.name}')">+ Escolher</button>
+          </div>
+        </div>
+      `).join("");
+    }
+
+    function renderChips() {
+      chipsContainer.innerHTML = SERVICES.map(item => `
+        <label class="chip-check" data-service="${item.name}">
+          <input type="checkbox" value="${item.name}">
+          ${item.name} (${item.price})
+        </label>
+      `).join("");
+
+      chipsContainer.querySelectorAll(".chip-check").forEach(label => {
+        label.addEventListener("click", (e) => {
+          e.preventDefault();
+          const name = label.dataset.service;
+          if (selectedServices.has(name)) {
+            selectedServices.delete(name);
+            label.classList.remove("selected");
+          } else {
+            selectedServices.add(name);
+            label.classList.add("selected");
+          }
+          updateSummary();
+        });
+      });
+    }
+
+    function quickSelect(serviceName) {
+      selectedServices.add(serviceName);
+      chipsContainer.querySelectorAll(".chip-check").forEach(label => {
+        if (label.dataset.service === serviceName) label.classList.add("selected");
+      });
+      updateSummary();
+      document.getElementById("orcamento").scrollIntoView({ behavior: "smooth" });
+    }
+
+    document.getElementById("bookingStyleChips").querySelectorAll(".chip-check").forEach(label => {
+      label.addEventListener("click", () => {
+        document.querySelectorAll("#bookingStyleChips .chip-check").forEach(l => l.classList.remove("selected"));
+        label.classList.add("selected");
+        label.querySelector("input").checked = true;
+        updateSummary();
+      });
+    });
+
+    function updateSummary() {
+      const list = Array.from(selectedServices);
+      const style = document.querySelector('input[name="style"]:checked')?.value || "Dark Moderno";
+      if (list.length === 0) {
+        summaryEl.textContent = "Selecione pelo menos uma opção acima para montar seu pedido.";
+        return;
+      }
+      summaryEl.textContent = `${list.join(", ")} · Estilo: ${style}`;
+    }
+
+    function buildRequestMessage() {
+      const list = Array.from(selectedServices);
+      const style = document.querySelector('input[name="style"]:checked')?.value || "Dark Moderno";
+      const bizName = document.getElementById("businessName").value.trim() || "Não informado";
+      const bizSeg = document.getElementById("businessSegment").value.trim() || "Não informado";
+      const itemsText = list.length > 0 ? list.join(", ") : "Quero ajuda para escolher o melhor modelo de site";
+
+      return `Olá, *NEXUS SITE*! Gostaria de solicitar a criação de um site:
+
+• *Projeto / Empresa:* ${bizName}
+• *Ramo:* ${bizSeg}
+• *Modelo escolhido:* ${itemsText}
+• *Visual preferido:* ${style}
+
+Como fazemos para iniciar?`;
+    }
+
+    document.querySelectorAll(".tab-btn").forEach(btn => {
+      btn.addEventListener("click", () => {
+        document.querySelectorAll(".tab-btn").forEach(b => b.classList.remove("active"));
+        btn.classList.add("active");
+        renderServices(btn.dataset.cat);
+      });
+    });
+
+    document.getElementById("sendWhatsappBtn").addEventListener("click", () => {
+      const message = buildRequestMessage();
+      const waNumber = getWhatsappNumber();
+      if (waNumber.length >= 12) {
+        window.open(`https://wa.me/${waNumber}?text=${encodeURIComponent(message)}`, "_blank");
+      } else {
+        window.open(`https://api.whatsapp.com/send?text=${encodeURIComponent(message)}`, "_blank");
+      }
+    });
+
+    document.getElementById("copyRequestBtn").addEventListener("click", async () => {
+      const message = buildRequestMessage();
+      const btn = document.getElementById("copyRequestBtn");
+      try {
+        await navigator.clipboard.writeText(message);
+        btn.textContent = "Resumo copiado!";
+        setTimeout(() => { btn.textContent = "Copiar resumo do pedido"; }, 2200);
+      } catch {
+        alert(message);
+      }
+    });
+
+    // Modal de configuração rápida do número
+    const modal = document.getElementById("configModal");
+    const waInput = document.getElementById("waInputConfig");
+
+    document.getElementById("openConfigBtn").addEventListener("click", () => {
+      waInput.value = getWhatsappNumber();
+      modal.classList.add("open");
+    });
+
+    document.getElementById("closeConfigBtn").addEventListener("click", () => {
+      modal.classList.remove("open");
+    });
+
+    document.getElementById("saveConfigBtn").addEventListener("click", () => {
+      const clean = waInput.value.replace(/\D/g, "");
+      if (clean.length >= 12) {
+        localStorage.setItem("nexus_site_wa", clean);
+        updatePhoneLabel();
+        modal.classList.remove("open");
+      } else {
+        alert("Informe o número completo com 55 + DDD + número (ex.: 5589999999999).");
+      }
+    });
+
+    renderServices("sites");
+    renderChips();
+    updatePhoneLabel();
+  </script>
+</body>
+</html>
